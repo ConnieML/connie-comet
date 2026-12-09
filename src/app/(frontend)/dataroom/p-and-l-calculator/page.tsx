@@ -9,6 +9,19 @@ export default function PAndLCalculatorPage() {
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-200 text-slate-800">
       <div className="container mx-auto px-6 py-16">
 
+        {/* Old-version notice */}
+        <div className="max-w-3xl mx-auto mb-10 flex flex-col sm:flex-row items-center justify-between gap-3 p-4 bg-amber-50 border border-amber-300 rounded-xl">
+          <p className="text-sm text-amber-900">
+            <strong>This is the old Connie calculator (2026 UAT).</strong> Kept for comparison. The figures here are not current.
+          </p>
+          <a
+            href="/dataroom/files/pricing-2027/calculator/index.html"
+            className="shrink-0 px-4 py-2 text-sm font-semibold text-white bg-teal-700 hover:bg-teal-800 rounded-full"
+          >
+            Open the 2027 calculator →
+          </a>
+        </div>
+
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-5xl font-light text-slate-800 mb-6">
