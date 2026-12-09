@@ -6,12 +6,12 @@ import LiveChatCard from './components/LiveChatCard'
 import CallUsCard from './components/CallUsCard'
 
 export const metadata: Metadata = {
-  title: 'Contact Us - Connie',
-  description: 'Get in touch with Connie. We help nonprofits transform their communications and scale their impact. Contact us via form, phone, or schedule a meeting.',
+  title: 'Contact Us - ThreadConnect',
+  description: 'Get in touch with ThreadConnect. We help nonprofits transform their communications and scale their impact. Contact us via form, phone, or schedule a meeting.',
   openGraph: {
-    title: 'Contact Us - Connie',
-    description: 'Get in touch with Connie. We help nonprofits transform their communications and scale their impact.',
-    url: 'https://connie.one/contact',
+    title: 'Contact Us - ThreadConnect',
+    description: 'Get in touch with ThreadConnect. We help nonprofits transform their communications and scale their impact.',
+    url: 'https://www.threadconnect.net/contact',
   },
 }
 

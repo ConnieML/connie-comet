@@ -45,7 +45,7 @@ export default async function Page({
       <div className="container mb-16">
         <div className="prose dark:prose-invert max-w-none">
           <h1>Blog</h1>
-          <p>Stay updated with the latest insights, news, and resources from Connie.</p>
+          <p>Stay updated with the latest insights, news, and resources from ThreadConnect.</p>
         </div>
       </div>
 
@@ -76,8 +76,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { pageNumber } = await params
   return {
-    title: `Blog - Page ${pageNumber || 1} | Connie`,
-    description: 'Stay updated with the latest insights, news, and resources from Connie.',
+    title: `Blog - Page ${pageNumber || 1} | ThreadConnect`,
+    description: 'Stay updated with the latest insights, news, and resources from ThreadConnect.',
   }
 }
 

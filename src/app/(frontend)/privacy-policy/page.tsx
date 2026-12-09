@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Connie',
-  description: 'Connie Website Privacy Notice - How we collect, use, and protect your personal information.',
+  title: 'Privacy Policy | ThreadConnect',
+  description: 'ThreadConnect Website Privacy Notice - How we collect, use, and protect your personal information.',
 }
 
 export default function PrivacyPolicyPage() {
@@ -35,14 +35,14 @@ export default function PrivacyPolicyPage() {
               1. Introduction and Scope
             </h2>
             <p className="text-lg text-slate-700 leading-relaxed mb-4">
-              This Website Privacy Notice ("Privacy Notice") describes how ConnieML, Inc. ("Connie," "we," "us," or "our") collects, uses, shares, and protects personal information when you visit our websites, including docs.connie.one, connie.plus, and connie.center (collectively, the "Sites"), and when you use our communication platform services designed specifically for community-based organizations (CBOs) and nonprofit entities.
+              This Website Privacy Notice ("Privacy Notice") describes how ConnieML, Inc. ("ThreadConnect," "we," "us," or "our") collects, uses, shares, and protects personal information when you visit our websites, including docs.connie.one, connie.plus, and connie.center (collectively, the "Sites"), and when you use our communication platform services designed specifically for community-based organizations (CBOs) and nonprofit entities.
             </p>
 
             <div className="mb-6">
               <h3 className="text-xl font-semibold text-slate-900 mb-3">This Privacy Notice applies to personal information we collect through:</h3>
               <ul className="list-disc pl-6 space-y-2 text-slate-700">
                 <li>Our websites and documentation platforms</li>
-                <li>Our Connie communication platform services</li>
+                <li>Our ThreadConnect communication platform services</li>
                 <li>Email communications, newsletters, and marketing materials</li>
                 <li>Customer support interactions</li>
                 <li>Events, webinars, and training sessions</li>
@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
               <h3 className="text-xl font-semibold text-slate-900 mb-3">This Privacy Notice does not apply to:</h3>
               <ul className="list-disc pl-6 space-y-2 text-slate-700">
                 <li>Information collected by third-party websites or services</li>
-                <li>Personal data processed by our customers through the Connie platform</li>
+                <li>Personal data processed by our customers through the ThreadConnect platform</li>
                 <li>Information collected by our business partners or service providers operating under their own privacy policies</li>
               </ul>
             </div>
@@ -267,7 +267,7 @@ export default function PrivacyPolicyPage() {
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
                   <li>In response to valid legal process (subpoenas, court orders, warrants)</li>
                   <li>To comply with applicable laws and regulations</li>
-                  <li>To protect the rights, property, or safety of Connie, our users, or others</li>
+                  <li>To protect the rights, property, or safety of ThreadConnect, our users, or others</li>
                   <li>In connection with investigations of fraud, security breaches, or illegal activities</li>
                 </ul>
               </div>
@@ -423,7 +423,7 @@ export default function PrivacyPolicyPage() {
               8. International Data Transfers
             </h2>
             <p className="text-slate-700 leading-relaxed mb-6">
-              Connie operates globally and may transfer personal information to countries other than your country of residence. When we transfer personal information internationally, we implement appropriate safeguards to protect your data:
+              ThreadConnect operates globally and may transfer personal information to countries other than your country of residence. When we transfer personal information internationally, we implement appropriate safeguards to protect your data:
             </p>
 
             <div className="space-y-6">
@@ -465,7 +465,7 @@ export default function PrivacyPolicyPage() {
               10. Third-Party Services
             </h2>
             <p className="text-slate-700 leading-relaxed mb-6">
-              Our Sites and services may contain links to third-party websites, applications, or services that are not owned or controlled by Connie. This Privacy Notice does not apply to these third-party services.
+              Our Sites and services may contain links to third-party websites, applications, or services that are not owned or controlled by ThreadConnect. This Privacy Notice does not apply to these third-party services.
             </p>
 
             <div className="mb-6">
@@ -610,7 +610,7 @@ export default function PrivacyPolicyPage() {
               Contact Information
             </h2>
             <div className="text-slate-700">
-              <p className="font-medium text-slate-900 mb-3">Connie</p>
+              <p className="font-medium text-slate-900 mb-3">ThreadConnect</p>
               <p className="leading-relaxed">
                 By Nevada Senior Services, Inc<br />
                 901 North Jones Boulevard<br />
@@ -631,7 +631,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <p>
                   <span className="font-medium">Website:</span>{' '}
-                  <a href="https://connie.one" className="text-indigo-600 hover:text-indigo-800 underline">
+                  <a href="https://www.threadconnect.net" className="text-indigo-600 hover:text-indigo-800 underline">
                     connie.one
                   </a>
                 </p>

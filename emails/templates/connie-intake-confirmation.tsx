@@ -34,18 +34,18 @@ export const ConnieIntakeConfirmation = ({
   return (
     <Html>
       <Head>
-        <title>Your Connie Testing Partner application — {refNumber}</title>
+        <title>Your ThreadConnect Testing Partner application — {refNumber}</title>
       </Head>
-      <Preview>Your Connie Testing Partner application — {refNumber}</Preview>
+      <Preview>Your ThreadConnect Testing Partner application — {refNumber}</Preview>
       <Body style={main}>
         <Container style={container}>
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -53,7 +53,7 @@ export const ConnieIntakeConfirmation = ({
           {/* Main Content */}
           <Section style={content}>
             <Heading style={h1}>
-              Thank you for applying to become a Connie Testing Partner
+              Thank you for applying to become a ThreadConnect Testing Partner
             </Heading>
 
             <Text style={text}>
@@ -62,7 +62,7 @@ export const ConnieIntakeConfirmation = ({
 
             <Text style={text}>
               We received your application on behalf of <strong>{orgName}</strong>, and
-              we&apos;re glad you want to help shape Connie. Below is a copy of everything you
+              we&apos;re glad you want to help shape ThreadConnect. Below is a copy of everything you
               submitted, for your records.
             </Text>
 
@@ -113,7 +113,7 @@ export const ConnieIntakeConfirmation = ({
                 <tr>
                   <td style={actionNumber}>1.</td>
                   <td style={actionText}>
-                    The Connie team reviews your information within 2 business days.
+                    The ThreadConnect team reviews your information within 2 business days.
                   </td>
                 </tr>
                 <tr>
@@ -146,7 +146,7 @@ export const ConnieIntakeConfirmation = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie ·{' '}
+              ThreadConnect ·{' '}
               <Link href="mailto:support@connie.team" style={link}>
                 support@connie.team
               </Link>
@@ -155,7 +155,7 @@ export const ConnieIntakeConfirmation = ({
               Reference: {refNumber}
             </Text>
             <Text style={footerAddress}>
-              © Connie
+              © ThreadConnect
             </Text>
           </Section>
         </Container>

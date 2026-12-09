@@ -22,7 +22,7 @@ export const WaitlistStatic: React.FC = () => {
           
           {/* Subtitle */}
           <p className="mb-12 text-2xl text-slate-600 dark:text-slate-400">
-            Join the waitlist for early access to Connie&apos;s closed beta
+            Join the waitlist for early access to ThreadConnect&apos;s closed beta
           </p>
           
           {/* Email Form with Glassmorphism */}

@@ -41,10 +41,10 @@ export const ConnieContactSubmission = ({
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -134,14 +134,14 @@ export const ConnieContactSubmission = ({
               <Text style={quickActionsTitle}>Quick Actions:</Text>
               <Text style={text}>
                 <Link
-                  href={`mailto:${email}?subject=Re: Your inquiry to Connie - ${company}`}
+                  href={`mailto:${email}?subject=Re: Your inquiry to ThreadConnect - ${company}`}
                   style={actionLink}
                 >
                   Reply to {name}
                 </Link>
               </Text>
               <Text style={text}>
-                <Link href="https://connie.one/contact" style={actionLink}>
+                <Link href="https://www.threadconnect.net/contact" style={actionLink}>
                   View Contact Page
                 </Link>
               </Text>
@@ -153,7 +153,7 @@ export const ConnieContactSubmission = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie Contact Form Notification
+              ThreadConnect Contact Form Notification
             </Text>
             <Text style={footerText}>
               This is an automated notification from connie.one

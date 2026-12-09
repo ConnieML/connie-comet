@@ -10,7 +10,7 @@ const defaultOpenGraph: Metadata['openGraph'] = {
     },
   ],
   siteName: 'Payload Website Template',
-  title: 'Payload Website Template',
+  title: 'ThreadConnect',
 }
 
 export const mergeOpenGraph = (og?: Metadata['openGraph']): Metadata['openGraph'] => {

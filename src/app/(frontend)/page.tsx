@@ -4,8 +4,8 @@ import type { Metadata } from 'next'
 import { Logo } from '@/components/Logo/Logo'
 
 export const metadata: Metadata = {
-  title: 'Connie - Communication Platform for Nonprofits',
-  description: 'Future home of Connie.one - Empowering community-based organizations through secure communication technology.',
+  title: 'ThreadConnect - Communication Platform for Nonprofits',
+  description: 'ThreadConnect workspace - Empowering community-based organizations through secure communication technology.',
 }
 
 export default function HomePage() {
@@ -21,7 +21,7 @@ export default function HomePage() {
           {/* Main Content */}
           <div className="space-y-6">
             <h1 className="text-5xl md:text-6xl font-semibold text-tc-800 tracking-tight">
-              Future Home of Connie.one
+              ThreadConnect Workspace
             </h1>
 
             <p className="text-xl md:text-2xl text-slate-600 leading-relaxed max-w-2xl mx-auto">

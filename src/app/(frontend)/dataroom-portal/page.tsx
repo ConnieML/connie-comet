@@ -49,7 +49,7 @@ export default function DataroomPortalPage() {
       <div className="container mx-auto px-6 py-16 relative z-10">
         <div className="text-center mb-16">
           <h1 className="text-5xl font-light text-slate-800 mb-6">
-            Connie Document Portal
+            ThreadConnect Document Portal
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
             Access business operations, technical documentation, and investor materials

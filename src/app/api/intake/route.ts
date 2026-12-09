@@ -247,7 +247,7 @@ export async function POST(request: Request) {
       },
     })
 
-    const serverUrl = process.env.NEXT_PUBLIC_SERVER_URL || 'https://connie.one'
+    const serverUrl = process.env.NEXT_PUBLIC_SERVER_URL || 'https://www.threadconnect.net'
     const payloadAdminUrl = `${serverUrl}/admin/collections/uat-submissions/${record.id}`
 
     // --- 4. PP lead (front door) — never fatal, one in-request retry --------
@@ -318,10 +318,10 @@ export async function POST(request: Request) {
       const resend = getResendClient()
 
       const { error: confirmErr } = await resend.emails.send({
-        from: 'Connie Team <intake@connie.one>',
+        from: 'ThreadConnect Team <intake@connie.one>',
         to: [String(formData.email)],
         replyTo: 'support@connie.team',
-        subject: `Your Connie Testing Partner application — ${refNumber}`,
+        subject: `Your ThreadConnect Testing Partner application — ${refNumber}`,
         react: ConnieIntakeConfirmation({
           refNumber,
           contactName: String(formData.contactName),
@@ -340,7 +340,7 @@ export async function POST(request: Request) {
         ? `https://connie.peopleperson.app/admin/leads/index/${ppLeadId}`
         : undefined
       const { error: internalErr } = await resend.emails.send({
-        from: 'Connie Intake <intake@connie.one>',
+        from: 'ThreadConnect Intake <intake@connie.one>',
         to: INTERNAL_RECIPIENTS,
         subject:
           `New Testing Partner Intake — ${formData.orgName} (${refNumber})` +

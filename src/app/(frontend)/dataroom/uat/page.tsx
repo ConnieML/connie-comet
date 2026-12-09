@@ -14,10 +14,10 @@ export default function UATDashboard() {
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="text-center">
             <h1 className="text-6xl font-light text-slate-900 mb-6">
-              🧪 Connie UAT Center
+              🧪 ThreadConnect UAT Center
             </h1>
             <p className="text-2xl text-slate-600 max-w-3xl mx-auto">
-              User Acceptance Testing Hub for Connie 2.0 Features
+              User Acceptance Testing Hub for ThreadConnect 2.0 Features
             </p>
           </div>
         </div>
@@ -208,7 +208,7 @@ export default function UATDashboard() {
           <div className="bg-gray-800 text-white p-8 rounded-lg text-center">
             <h3 className="text-2xl font-bold mb-4">🎯 UAT Mission</h3>
             <p className="text-lg opacity-90 mb-4">
-              Ensuring every Connie feature meets the reliability, usability, and accessibility standards 
+              Ensuring every ThreadConnect feature meets the reliability, usability, and accessibility standards 
               required by nonprofit organizations serving vulnerable populations.
             </p>
             <div className="text-sm opacity-80">

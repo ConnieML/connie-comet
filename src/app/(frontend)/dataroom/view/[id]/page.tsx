@@ -188,7 +188,7 @@ export default function DocumentViewPage({ params }: PageProps) {
           {/* Watermark */}
           <div className="text-center mt-8">
             <p className="text-slate-600 text-xs">
-              CONFIDENTIAL - Connie Corp Data Room - {new Date().toLocaleDateString()}
+              CONFIDENTIAL - ThreadConnect Data Room - {new Date().toLocaleDateString()}
             </p>
             <div className="mt-2">
               <span className="inline-block px-2 py-1 bg-pink-100 text-pink-700 text-xs rounded border border-pink-300">

@@ -163,7 +163,7 @@ export default function InvestorDataroomPage() {
                 <span className="text-sm text-green-700">Authenticated</span>
               </div>
               <a
-                href="https://connie.one"
+                href="https://www.threadconnect.net"
                 className="inline-flex items-center px-4 py-2 bg-slate-100 hover:bg-slate-200 border border-slate-300 rounded-full transition-colors"
               >
                 <svg className="w-4 h-4 mr-2 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">

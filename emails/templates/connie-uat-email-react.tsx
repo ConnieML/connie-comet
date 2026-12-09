@@ -26,16 +26,16 @@ export const ConnieUATInviteEmail = ({
   return (
     <Html>
       <Head />
-      <Preview>You're invited to join the Connie UAT Cohort Program</Preview>
+      <Preview>You're invited to join the ThreadConnect UAT Cohort Program</Preview>
       <Body style={main}>
         <Container style={container}>
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -44,7 +44,7 @@ export const ConnieUATInviteEmail = ({
           <Section style={content}>
             <Heading style={h1}>
               You're Invited:<br />
-              🧪 Connie UAT Cohort Program
+              🧪 ThreadConnect UAT Cohort Program
             </Heading>
 
             {/* Internal Test Alert */}
@@ -61,13 +61,13 @@ export const ConnieUATInviteEmail = ({
             <Text style={text}>Hi {organizationName} team,</Text>
 
             <Text style={text}>
-              Thank you for your interest in joining the Connie UAT Cohort,
+              Thank you for your interest in joining the ThreadConnect UAT Cohort,
               the communication platform built specifically for nonprofits serving
               vulnerable populations.
             </Text>
 
             <Text style={text}>
-              We're excited to work with {organizationName} to test and refine Connie
+              We're excited to work with {organizationName} to test and refine ThreadConnect
               before our full launch. Your feedback will directly shape the future of
               nonprofit communication technology.
             </Text>
@@ -83,7 +83,7 @@ export const ConnieUATInviteEmail = ({
                 organization's specific needs and communication patterns.
               </Text>
 
-              <Button style={button} href="https://connie.one/dataroom/user-acceptance-testing/discovery">
+              <Button style={button} href="https://www.threadconnect.net/dataroom/user-acceptance-testing/discovery">
                 🧪 Start UAT Discovery
               </Button>
 
@@ -112,7 +112,7 @@ export const ConnieUATInviteEmail = ({
             <Text style={signature}>
               Looking forward to partnering with you,
               <br />
-              <strong>The Connie Team</strong>
+              <strong>The ThreadConnect Team</strong>
             </Text>
           </Section>
 
@@ -121,10 +121,10 @@ export const ConnieUATInviteEmail = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie - Communication Platform for Nonprofits
+              ThreadConnect - Communication Platform for Nonprofits
             </Text>
             <Text style={footerText}>
-              <Link href="https://connie.one" style={footerLink}>
+              <Link href="https://www.threadconnect.net" style={footerLink}>
                 connie.one
               </Link>
               {' · '}

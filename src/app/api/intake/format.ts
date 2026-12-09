@@ -125,7 +125,7 @@ export const buildEmailSections = (formData: FormData): Section[] => {
   push(vision.items, 'Additional Context', str(formData.additionalContext))
   push(
     vision.items,
-    'How They Heard About Connie',
+    'How They Heard About ThreadConnect',
     str(formData.referralDetails)
       ? `${str(formData.howHeard)} — ${str(formData.referralDetails)}`
       : str(formData.howHeard),
@@ -154,7 +154,7 @@ export const buildCalculatorLink = (formData: FormData, refNumber: string): stri
     n(formData.formSubmissions),
     refNumber,
   ].join('~')
-  return `https://connie.one/dataroom/p-and-l-calculator?p=${p}`
+  return `https://www.threadconnect.net/dataroom/p-and-l-calculator?p=${p}`
 }
 
 // PP lead description: the FULL submission, formatted as simple HTML so staff
@@ -162,7 +162,7 @@ export const buildCalculatorLink = (formData: FormData, refNumber: string): stri
 export const buildPPLeadDescription = (formData: FormData, refNumber: string): string => {
   const sections = buildEmailSections(formData)
   const parts: string[] = [
-    `<p><strong>Testing Partner Intake — ${esc(refNumber)}</strong><br>Submitted via connie.one/intake</p>`,
+    `<p><strong>Testing Partner Intake — ${esc(refNumber)}</strong><br>Submitted via threadconnect.net/intake</p>`,
     `<p>💰 <a href="${buildCalculatorLink(formData, refNumber)}">Open P&amp;L calculator — prefilled with this submission's volumes</a></p>`,
   ]
   for (const section of sections) {

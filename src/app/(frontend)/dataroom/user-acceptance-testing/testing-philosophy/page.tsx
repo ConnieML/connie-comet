@@ -32,7 +32,7 @@ export default function TestingPhilosophyPage() {
         <div className="max-w-4xl mx-auto mb-12">
           <div className="bg-white/80 backdrop-blur-sm border border-slate-300 rounded-2xl p-8 shadow-lg">
             <p className="text-lg text-slate-700 leading-relaxed">
-              When we test Connie, we&apos;re not just walking through a list of features. We&apos;re checking whether{' '}
+              When we test ThreadConnect, we&apos;re not just walking through a list of features. We&apos;re checking whether{' '}
               <strong>real people can do their real jobs</strong>. That&apos;s why the spreadsheet is shaped the way it is &mdash;
               three layers instead of one.
             </p>
@@ -185,7 +185,7 @@ export default function TestingPhilosophyPage() {
                 src="https://docs.google.com/spreadsheets/d/1eMbbJB8aq7isnuX0tChN7zBjeAU_c2tdxnIwLt-aCRs/preview?gid=692599242&single=true&widget=true&headers=false&chrome=false"
                 className="w-full"
                 style={{ height: '700px', border: 0 }}
-                title="Connie UAT Feature Pyramid"
+                title="ThreadConnect UAT Feature Pyramid"
                 loading="lazy"
               />
             </div>

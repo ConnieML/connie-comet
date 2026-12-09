@@ -31,7 +31,7 @@ const CATEGORIES = [
     tint: 'from-purple-50 to-violet-50 border-purple-200',
     accent: 'text-purple-700',
     lead: 'Keeps the platform improving',
-    body: 'Pays back what built Connie and funds the development that continues. In NSS’s books this is the Professional Services line.',
+    body: 'Pays back what built ThreadConnect and funds the development that continues. In NSS’s books this is the Professional Services line.',
   },
   {
     n: '4',
@@ -40,7 +40,7 @@ const CATEGORIES = [
     tint: 'from-amber-50 to-orange-50 border-amber-200',
     accent: 'text-amber-700',
     lead: 'Helps your team',
-    body: '24 onboarding hours plus 5 free work-order hours, then the same ticketing system that runs Connie support today.',
+    body: '24 onboarding hours plus 5 free work-order hours, then the same ticketing system that runs ThreadConnect support today.',
   },
 ]
 
@@ -52,7 +52,7 @@ const BENEFITS = [
   },
   {
     icon: '🤝',
-    title: '24 hours of Connie Premium Support',
+    title: '24 hours of ThreadConnect Premium Support',
     body: 'Eight hours a month across your first three months. Unused hours roll forward through your UAT engagement. No new hours accrue after month three — the bank is what it is.',
   },
   {
@@ -63,7 +63,7 @@ const BENEFITS = [
   {
     icon: '🎟️',
     title: 'The same support desk everyone uses',
-    body: 'For everything day to day you work through the same ticketing system that runs Connie support today — the operation every partner shares, not a side channel.',
+    body: 'For everything day to day you work through the same ticketing system that runs ThreadConnect support today — the operation every partner shares, not a side channel.',
   },
 ]
 
@@ -110,7 +110,7 @@ export default function UATPricingPolicyPage() {
           <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-6 mb-10 shadow-sm">
             <h2 className="text-lg font-semibold text-slate-800 mb-2">UAT partners only</h2>
             <p className="text-slate-700 leading-relaxed">
-              This pricing policy covers Connie UAT partners only. Commercial pricing and terms
+              This pricing policy covers ThreadConnect UAT partners only. Commercial pricing and terms
               will be published before public launch.
             </p>
           </div>
@@ -225,21 +225,21 @@ export default function UATPricingPolicyPage() {
               How nonprofits can take part
             </h2>
             <p className="text-slate-600 leading-relaxed">
-              The Connie UAT pilot is by invitation. To request an invitation, or to suggest a
+              The ThreadConnect UAT pilot is by invitation. To request an invitation, or to suggest a
               nonprofit that might be a good fit, complete the{' '}
               <Link href="/intake" className="text-blue-600 font-semibold hover:underline">
                 interest form
               </Link>
-              . A member of the Connie team will follow up with more information and next steps.
+              . A member of the ThreadConnect team will follow up with more information and next steps.
             </p>
           </div>
 
           {/* Sources */}
           <p className="mt-10 text-xs text-slate-500 leading-relaxed text-center max-w-3xl mx-auto">
-            <strong>Where these numbers come from.</strong> Connie&rsquo;s June 2026 monthly close;
+            <strong>Where these numbers come from.</strong> ThreadConnect&rsquo;s June 2026 monthly close;
             June and July 2026 Twilio invoices checked against current published rates; the
             four-category model and the work-order rate from stakeholder correspondence of
-            November 3 and November 11, 2025. Full working papers are held with Connie finance.
+            November 3 and November 11, 2025. Full working papers are held with ThreadConnect finance.
           </p>
         </div>
       </div>

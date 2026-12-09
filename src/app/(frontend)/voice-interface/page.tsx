@@ -218,7 +218,7 @@ export default function VoiceInterfacePage() {
             Voice Interface
           </h1>
           <p className="text-xl text-slate-600">
-            Available voice agents for your Connie contact center applications
+            Available voice agents for your ThreadConnect contact center applications
           </p>
         </div>
 

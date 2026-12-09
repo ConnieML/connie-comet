@@ -1,5 +1,3 @@
-'use client'
-
 import React from 'react'
 import Link from 'next/link'
 
@@ -40,87 +38,118 @@ export default function FinancialPage() {
             Financial Reports & Tools
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Interactive calculators, pricing models, unit economics, cash flow projections
+            ThreadConnect 2027 pricing, plus the Connie models it grew out of
           </p>
         </div>
 
         {/* Financial Tools & Reports */}
         <div className="max-w-6xl mx-auto space-y-8">
 
-          {/* Interactive Tools Section */}
-          <div className="bg-blue-50 border-2 border-blue-200 rounded-2xl p-8">
-            <h3 className="text-xl font-semibold text-blue-900 mb-4">💰 Interactive Tools</h3>
+          {/* ThreadConnect 2027 pricing — current work */}
+          <div className="bg-teal-50 border-2 border-teal-300 rounded-2xl p-8">
+            <h3 className="text-xl font-semibold text-teal-900 mb-1">ThreadConnect 2027 Pricing</h3>
+            <p className="text-sm text-teal-800 mb-4">Draft for review. Not for distribution until the CEO sends it.</p>
+            <div className="grid md:grid-cols-2 gap-4">
+              <a
+                href="/dataroom/files/pricing-2027/kit-view.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block p-4 bg-white rounded-lg border border-teal-300 hover:border-teal-500 hover:shadow-md transition-all"
+              >
+                <h4 className="font-semibold text-teal-900 mb-1">2027 Pricing Kit</h4>
+                <p className="text-sm text-teal-700">Pricing at a glance, the pricing page, the pricing policy and the numbers behind them. Web view.</p>
+              </a>
+              <a
+                href="/dataroom/files/pricing-2027/ThreadConnect-2027-Pricing-Kit.docx"
+                className="block p-4 bg-white rounded-lg border border-teal-300 hover:border-teal-500 hover:shadow-md transition-all"
+              >
+                <h4 className="font-semibold text-teal-900 mb-1">2027 Pricing Kit (Word)</h4>
+                <p className="text-sm text-teal-700">Download the Word master, as of 8 Dec 2026.</p>
+              </a>
+              <a
+                href="/dataroom/files/pricing-2027/pricing-page/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block p-4 bg-white rounded-lg border border-teal-300 hover:border-teal-500 hover:shadow-md transition-all"
+              >
+                <h4 className="font-semibold text-teal-900 mb-1">Pricing Page (draft)</h4>
+                <p className="text-sm text-teal-700">Silver, Gold and Platinum as a customer would see them.</p>
+              </a>
+              <div className="block p-4 bg-white rounded-lg border border-dashed border-teal-300">
+                <h4 className="font-semibold text-teal-900 mb-1">2027 Calculator</h4>
+                <p className="text-sm text-teal-700">Coming next, beside the 2026 calculator below, so the two can be compared.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Connie history */}
+          <div className="bg-slate-50 border-2 border-slate-300 rounded-2xl p-8">
+            <h3 className="text-xl font-semibold text-slate-800 mb-1">Connie history (2024 to 2026)</h3>
+            <p className="text-sm text-slate-600 mb-4">Tools and models from before the ThreadConnect rebrand, kept for reference. Figures here are not current.</p>
             <div className="grid md:grid-cols-2 gap-4">
               <Link
                 href="/dataroom/p-and-l-calculator"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">P&L Calculator</h4>
-                <p className="text-sm text-blue-700">Interactive pricing calculator with wholesale costs, margin scenarios, and break-even analysis</p>
+                <h4 className="font-semibold text-slate-800 mb-1">P&amp;L Calculator (2026 UAT)</h4>
+                <p className="text-sm text-slate-600">Pricing calculator with wholesale costs, margin scenarios and break-even analysis</p>
               </Link>
-            </div>
-          </div>
-
-          {/* Financial Models & Reports Section */}
-          <div className="bg-blue-50 border-2 border-blue-200 rounded-2xl p-8">
-            <h3 className="text-xl font-semibold text-blue-900 mb-4">📊 Financial Models & Reports</h3>
-            <div className="grid md:grid-cols-2 gap-4">
 
               <a
                 href="https://docs.google.com/spreadsheets/d/1nZJ-Q9T1m7ByfmtNdWI8dWCNbHA8ErVCcBTltQ1RG9w/edit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">Executive Summary Dashboard</h4>
-                <p className="text-sm text-blue-700">At-a-glance financial metrics and pricing scenarios</p>
+                <h4 className="font-semibold text-slate-800 mb-1">Executive Summary Dashboard</h4>
+                <p className="text-sm text-slate-600">At-a-glance financial metrics and pricing scenarios</p>
               </a>
 
               <a
                 href="https://docs.google.com/spreadsheets/d/1hXNTKUyHumPXiSJS7R4PBlGGxkdQpxSyc2OKc9UFZtc/edit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">Unit Economics Model</h4>
-                <p className="text-sm text-blue-700">Pricing scenarios and break-even analysis</p>
+                <h4 className="font-semibold text-slate-800 mb-1">Unit Economics Model</h4>
+                <p className="text-sm text-slate-600">Pricing scenarios and break-even analysis</p>
               </a>
 
               <a
                 href="https://docs.google.com/spreadsheets/d/1RcpBrr6MYTcSKEjmVgotagSYzttv85mfL3A2hLkaR3M/edit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">Cash Flow Runway Model</h4>
-                <p className="text-sm text-blue-700">Revenue scenarios and runway projections</p>
+                <h4 className="font-semibold text-slate-800 mb-1">Cash Flow Runway Model</h4>
+                <p className="text-sm text-slate-600">Revenue scenarios and runway projections</p>
               </a>
 
               <a
                 href="https://docs.google.com/spreadsheets/d/1nZJ-Q9T1m7ByfmtNdWI8dWCNbHA8ErVCcBTltQ1RG9w/edit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">NSS In-Kind Tracker</h4>
-                <p className="text-sm text-blue-700">UAT partnership value and renewal planning</p>
+                <h4 className="font-semibold text-slate-800 mb-1">NSS In-Kind Tracker</h4>
+                <p className="text-sm text-slate-600">UAT partnership value and renewal planning</p>
               </a>
 
               <a
                 href="https://docs.google.com/spreadsheets/d/1nZJ-Q9T1m7ByfmtNdWI8dWCNbHA8ErVCcBTltQ1RG9w/edit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block p-4 bg-white rounded-lg border border-blue-300 hover:border-blue-500 hover:shadow-md transition-all"
+                className="block p-4 bg-white rounded-lg border border-slate-300 hover:border-slate-500 hover:shadow-md transition-all"
               >
-                <h4 className="font-semibold text-blue-900 mb-1">COGS Classification</h4>
-                <p className="text-sm text-blue-700">Transaction-level wholesale costs breakdown</p>
+                <h4 className="font-semibold text-slate-800 mb-1">COGS Classification</h4>
+                <p className="text-sm text-slate-600">Transaction-level wholesale costs breakdown</p>
               </a>
 
-              <div className="block p-4 bg-white rounded-lg border border-blue-300">
-                <h4 className="font-semibold text-blue-900 mb-1">UAT Success Story</h4>
-                <p className="text-sm text-blue-700">10-slide presentation: Dec 2024 → Oct 2025 validation journey</p>
+              <div className="block p-4 bg-white rounded-lg border border-slate-300">
+                <h4 className="font-semibold text-slate-800 mb-1">UAT Success Story</h4>
+                <p className="text-sm text-slate-600">10-slide presentation: Dec 2024 → Oct 2025 validation journey</p>
               </div>
 
             </div>

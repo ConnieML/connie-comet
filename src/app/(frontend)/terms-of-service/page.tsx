@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Connie',
-  description: 'Connie Terms of Service - Legal terms and conditions for using Connie services.',
+  title: 'Terms of Service | ThreadConnect',
+  description: 'ThreadConnect Terms of Service - Legal terms and conditions for using ThreadConnect services.',
 }
 
 export default function TermsOfServicePage() {
@@ -88,16 +88,16 @@ export default function TermsOfServicePage() {
               </div>
 
               <div>
-                <h3 className="text-xl font-semibold text-slate-900 mb-2">Connie Data</h3>
+                <h3 className="text-xl font-semibold text-slate-900 mb-2">ThreadConnect Data</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means any data that is (a) derived or generated from the use or provision of the Services that does not identify you, your End Users, or any natural person or is anonymized, de-identified, and/or aggregated such that it can no longer identify you, your End Users, or any natural person or (b) any Customer Data that is anonymized, de-identified, and/or aggregated by Connie in accordance with this Agreement.
+                  Means any data that is (a) derived or generated from the use or provision of the Services that does not identify you, your End Users, or any natural person or is anonymized, de-identified, and/or aggregated such that it can no longer identify you, your End Users, or any natural person or (b) any Customer Data that is anonymized, de-identified, and/or aggregated by ThreadConnect in accordance with this Agreement.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 mb-2">Customer Data</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means any data (a) provided by you or your End Users to Connie in connection with your use of the Services or (b) generated for your use as part of the Services. Customer Data excludes any Connie Data.
+                  Means any data (a) provided by you or your End Users to ThreadConnect in connection with your use of the Services or (b) generated for your use as part of the Services. Customer Data excludes any ThreadConnect Data.
                 </p>
               </div>
 
@@ -111,7 +111,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 mb-2">Documentation</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means Connie's documentation, including any usage guides and policies, for the Services.
+                  Means ThreadConnect's documentation, including any usage guides and policies, for the Services.
                 </p>
               </div>
 
@@ -132,21 +132,21 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 mb-2">Order Form</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means an ordering document between you and Connie, or any of their Affiliates, that specifies mutually agreed upon rates for certain Services and any commercial terms related thereto.
+                  Means an ordering document between you and ThreadConnect, or any of their Affiliates, that specifies mutually agreed upon rates for certain Services and any commercial terms related thereto.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 mb-2">Services</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means the products and services provided by Connie or its Affiliates, as applicable, including all updates, modifications, or improvements thereto, that you purchase pursuant to an Order Form or otherwise use. Services excludes any Customer Services and Third Party Services.
+                  Means the products and services provided by ThreadConnect or its Affiliates, as applicable, including all updates, modifications, or improvements thereto, that you purchase pursuant to an Order Form or otherwise use. Services excludes any Customer Services and Third Party Services.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 mb-2">Third Party Services</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Means any products, services, or software components that are purchased by you from Connie, but provided, or otherwise made available, by a third party (i.e., a party other than Connie). Third Party Services are governed by a separate agreement between you and the third-party provider.
+                  Means any products, services, or software components that are purchased by you from ThreadConnect, but provided, or otherwise made available, by a third party (i.e., a party other than ThreadConnect). Third Party Services are governed by a separate agreement between you and the third-party provider.
                 </p>
               </div>
             </div>
@@ -161,10 +161,10 @@ export default function TermsOfServicePage() {
             <div className="space-y-8">
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">2.1 Provision of the Services</h3>
-                <p className="text-slate-700 leading-relaxed mb-3">Connie will:</p>
+                <p className="text-slate-700 leading-relaxed mb-3">ThreadConnect will:</p>
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
                   <li>Provide the Services to you pursuant to this Agreement, the applicable Documentation, and any applicable Order Form(s)</li>
-                  <li>Comply with applicable laws regarding Connie's provision of the Services to its customers generally</li>
+                  <li>Comply with applicable laws regarding ThreadConnect's provision of the Services to its customers generally</li>
                   <li>Use commercially reasonable efforts to scan, detect, and delete Malicious Code</li>
                   <li>Use trained, qualified personnel to provide the Services</li>
                   <li>Use commercially reasonable efforts to provide you with applicable support for the Services</li>
@@ -179,7 +179,7 @@ export default function TermsOfServicePage() {
                   <li>Not transfer, resell, lease, license, or otherwise make available the Services to third parties (except to make the Services available to your End Users) or offer them on a standalone basis</li>
                   <li>Use the Services only in accordance with this Agreement, the applicable Documentation, any applicable Order Form(s), and applicable law or regulation</li>
                   <li>Be solely responsible for all acts, omissions, and activities of your End Users, including their compliance with this Agreement</li>
-                  <li>Use commercially reasonable efforts to prevent unauthorized access to or use of the Services and notify Connie promptly of any such unauthorized access or use</li>
+                  <li>Use commercially reasonable efforts to prevent unauthorized access to or use of the Services and notify ThreadConnect promptly of any such unauthorized access or use</li>
                   <li>Provide reasonable cooperation regarding information requests from law enforcement, regulators, or telecommunications providers</li>
                   <li>Comply with your representations and warranties set forth in Section 5</li>
                 </ul>
@@ -188,7 +188,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">2.3 Suspension of Services</h3>
                 <p className="text-slate-700 leading-relaxed mb-3">
-                  Connie may suspend the Services upon written notice to you if Connie, in good faith, determines:
+                  ThreadConnect may suspend the Services upon written notice to you if ThreadConnect, in good faith, determines:
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
                   <li>That you or your End Users materially breach the acceptable use policy</li>
@@ -205,7 +205,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">2.4 Changes to the Services</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  You acknowledge that the features and functions of the Services may change over time. Connie will not materially decrease the overall functionality of the Services. Connie will use commercially reasonable efforts to notify you at least sixty (60) days prior to implementation of any non-backwards compatible changes.
+                  You acknowledge that the features and functions of the Services may change over time. ThreadConnect will not materially decrease the overall functionality of the Services. ThreadConnect will use commercially reasonable efforts to notify you at least sixty (60) days prior to implementation of any non-backwards compatible changes.
                 </p>
               </div>
             </div>
@@ -230,7 +230,7 @@ export default function TermsOfServicePage() {
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.2.1 Taxes</h4>
                 <p className="text-slate-700 leading-relaxed">
-                  All fees are exclusive of any applicable taxes, levies, duties, or other similar exactions imposed by a legal, governmental, or regulatory authority in any applicable jurisdiction. You will pay all taxes in connection with this Agreement, excluding any taxes based on Connie's net income, property, or employees.
+                  All fees are exclusive of any applicable taxes, levies, duties, or other similar exactions imposed by a legal, governmental, or regulatory authority in any applicable jurisdiction. You will pay all taxes in connection with this Agreement, excluding any taxes based on ThreadConnect's net income, property, or employees.
                 </p>
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.2.2 Communications Charges</h4>
@@ -240,7 +240,7 @@ export default function TermsOfServicePage() {
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.2.3 Exemption</h4>
                 <p className="text-slate-700 leading-relaxed">
-                  If you are exempt from paying certain taxes or communications surcharges, you will provide the necessary exemption information as requested by Connie. You will be exempt on a going-forward basis once Connie has approved your exemption request.
+                  If you are exempt from paying certain taxes or communications surcharges, you will provide the necessary exemption information as requested by ThreadConnect. You will be exempt on a going-forward basis once ThreadConnect has approved your exemption request.
                 </p>
               </div>
 
@@ -252,22 +252,22 @@ export default function TermsOfServicePage() {
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.3.1 Credit Card</h4>
                 <p className="text-slate-700 leading-relaxed">
-                  If you elect to add funds to your account by credit card, you are responsible for ensuring sufficient funds cover the fees. If your account does not have sufficient funds or your credit card declines, Connie may suspend the provision of the Services until the fees are paid in full.
+                  If you elect to add funds to your account by credit card, you are responsible for ensuring sufficient funds cover the fees. If your account does not have sufficient funds or your credit card declines, ThreadConnect may suspend the provision of the Services until the fees are paid in full.
                 </p>
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.3.2 Invoicing</h4>
-                <p className="text-slate-700 leading-relaxed mb-3">If you elect to receive invoices and Connie approves, then:</p>
+                <p className="text-slate-700 leading-relaxed mb-3">If you elect to receive invoices and ThreadConnect approves, then:</p>
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
                   <li>Invoices will be sent to you each month via email to the email address you designate</li>
                   <li>You will pay the fees due within thirty (30) days of the date of the invoice</li>
                 </ul>
                 <p className="text-slate-700 leading-relaxed mt-3">
-                  Fees are payable in United States dollars unless otherwise specified. If you fail to pay on time, Connie may assess a late fee and suspend services.
+                  Fees are payable in United States dollars unless otherwise specified. If you fail to pay on time, ThreadConnect may assess a late fee and suspend services.
                 </p>
 
                 <h4 className="text-xl font-semibold text-slate-900 mb-3 mt-4">3.3.3 Payment Disputes</h4>
                 <p className="text-slate-700 leading-relaxed">
-                  You will notify Connie in writing within sixty (60) days of any fee dispute. You must act reasonably and in good faith when disputing charges.
+                  You will notify ThreadConnect in writing within sixty (60) days of any fee dispute. You must act reasonably and in good faith when disputing charges.
                 </p>
               </div>
             </div>
@@ -284,15 +284,15 @@ export default function TermsOfServicePage() {
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">4.1 Ownership Rights</h3>
                 <p className="text-slate-700 leading-relaxed mb-3">As between the parties:</p>
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
-                  <li>Connie exclusively owns all rights in the Services, Documentation, Connie's Confidential Information, and Connie Data</li>
-                  <li>You exclusively own all rights in Customer Services, your Confidential Information, and Customer Data (subject to Connie's rights to process Customer Data)</li>
+                  <li>ThreadConnect exclusively owns all rights in the Services, Documentation, ThreadConnect's Confidential Information, and ThreadConnect Data</li>
+                  <li>You exclusively own all rights in Customer Services, your Confidential Information, and Customer Data (subject to ThreadConnect's rights to process Customer Data)</li>
                 </ul>
               </div>
 
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">4.2 Customer Data</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  You grant Connie and its Affiliates the right to process Customer Data as necessary to provide the Services in a manner consistent with this Agreement. You are responsible for the quality and integrity of Customer Data.
+                  You grant ThreadConnect and its Affiliates the right to process Customer Data as necessary to provide the Services in a manner consistent with this Agreement. You are responsible for the quality and integrity of Customer Data.
                 </p>
               </div>
 
@@ -320,7 +320,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">4.4 Use of Marks</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  You grant Connie the right to use and display your name, logo, and description of your use case(s) on Connie's website, in earnings releases and calls, and in marketing and promotional materials, subject to your standard trademark usage guidelines.
+                  You grant ThreadConnect the right to use and display your name, logo, and description of your use case(s) on ThreadConnect's website, in earnings releases and calls, and in marketing and promotional materials, subject to your standard trademark usage guidelines.
                 </p>
               </div>
             </div>
@@ -350,14 +350,14 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">5.3 Consents and Permissions</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  You represent and warrant that you have provided adequate notices and obtained necessary permissions and consents required to enable Connie to process all Customer Data.
+                  You represent and warrant that you have provided adequate notices and obtained necessary permissions and consents required to enable ThreadConnect to process all Customer Data.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">5.4 Services</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Connie represents and warrants that the Services perform materially in accordance with the applicable Documentation. Your exclusive remedy for breach will be, at Connie's option, to remediate any material non-conformity or refund fees for the affected period.
+                  ThreadConnect represents and warrants that the Services perform materially in accordance with the applicable Documentation. Your exclusive remedy for breach will be, at ThreadConnect's option, to remediate any material non-conformity or refund fees for the affected period.
                 </p>
               </div>
 
@@ -378,23 +378,23 @@ export default function TermsOfServicePage() {
 
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-semibold text-slate-900 mb-4">6.1 Indemnification by Connie</h3>
+                <h3 className="text-2xl font-semibold text-slate-900 mb-4">6.1 Indemnification by ThreadConnect</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Connie will defend you and your Affiliates from and against any third party claim alleging that Connie's provision of the Services infringes or misappropriates such third party's intellectual property rights, and will indemnify you from damages, attorneys' fees, and costs awarded against you or settlement amounts approved by Connie.
+                  ThreadConnect will defend you and your Affiliates from and against any third party claim alleging that ThreadConnect's provision of the Services infringes or misappropriates such third party's intellectual property rights, and will indemnify you from damages, attorneys' fees, and costs awarded against you or settlement amounts approved by ThreadConnect.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">6.2 Indemnification by Customer</h3>
                 <p className="text-slate-700 leading-relaxed mb-3">
-                  You will defend Connie and its Affiliates from and against any third party claim alleging or arising out of:
+                  You will defend ThreadConnect and its Affiliates from and against any third party claim alleging or arising out of:
                 </p>
                 <ul className="list-disc pl-6 space-y-2 text-slate-700">
                   <li>Your or your End Users' breach of Section 2.2 (Customer Responsibilities)</li>
                   <li>Any Customer Services infringing or misappropriating third party intellectual property rights</li>
                 </ul>
                 <p className="text-slate-700 leading-relaxed mt-3">
-                  You will indemnify Connie from damages, attorneys' fees, and costs awarded against Connie or settlement amounts you approve.
+                  You will indemnify ThreadConnect from damages, attorneys' fees, and costs awarded against ThreadConnect or settlement amounts you approve.
                 </p>
               </div>
 
@@ -539,7 +539,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">9.5 Notices</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  Notices to Connie:{' '}
+                  Notices to ThreadConnect:{' '}
                   <a href="mailto:legal@connie.one" className="text-indigo-600 hover:text-indigo-800 underline">
                     legal@connie.one
                   </a>
@@ -628,7 +628,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h3 className="text-2xl font-semibold text-slate-900 mb-4">10.3 Partner Programs</h3>
                 <p className="text-slate-700 leading-relaxed">
-                  If you are participating in any Connie partner program, additional terms apply as specified in the partner program documentation.
+                  If you are participating in any ThreadConnect partner program, additional terms apply as specified in the partner program documentation.
                 </p>
               </div>
             </div>
@@ -640,7 +640,7 @@ export default function TermsOfServicePage() {
               Contact Information
             </h2>
             <div className="text-slate-700">
-              <p className="font-medium text-slate-900 mb-3">Connie</p>
+              <p className="font-medium text-slate-900 mb-3">ThreadConnect</p>
               <p className="leading-relaxed">
                 By Nevada Senior Services, Inc<br />
                 901 North Jones Boulevard<br />
@@ -667,7 +667,7 @@ export default function TermsOfServicePage() {
                 </p>
                 <p>
                   <span className="font-medium">Website:</span>{' '}
-                  <a href="https://connie.one" className="text-indigo-600 hover:text-indigo-800 underline">
+                  <a href="https://www.threadconnect.net" className="text-indigo-600 hover:text-indigo-800 underline">
                     connie.one
                   </a>
                 </p>

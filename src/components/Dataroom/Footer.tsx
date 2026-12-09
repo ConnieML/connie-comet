@@ -13,10 +13,10 @@ export function DataroomFooter() {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
               <div className="w-8 h-8 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold">
-                C
+                T
               </div>
               <span className="text-xl font-light text-gray-900 dark:text-white">
-                Connie Corp
+                ThreadConnect
               </span>
             </div>
             <p className="text-gray-600 dark:text-gray-400 mb-6 max-w-md">
@@ -65,14 +65,14 @@ export function DataroomFooter() {
         <div className="border-t border-gray-200 dark:border-gray-700 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              © 2024 Connie Corp. All rights reserved.
+              © 2026 ConnieML, Inc. All rights reserved.
             </p>
             <div className="flex items-center space-x-4 mt-4 md:mt-0">
               <span className="inline-block px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 text-xs rounded-full">
                 DEMO DATAROOM
               </span>
               <span className="text-sm text-gray-500 dark:text-gray-400">
-                Secured by Connie Platform
+                Secured by ThreadConnect Platform
               </span>
             </div>
           </div>

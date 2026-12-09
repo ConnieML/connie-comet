@@ -13,7 +13,7 @@
  * disagreement resolved in favour of published list price (the conservative
  * direction for a partner quote).
  *
- * Canonical document: Connie UAT Partner Pricing Policy, August 2026.
+ * Canonical document: ThreadConnect UAT Partner Pricing Policy, August 2026.
  * Do not edit a number here without updating that policy in the same change.
  */
 
@@ -125,7 +125,7 @@ export const FLAT_CHARGES = [
     label: 'Platform Services',
     amount: 550,
     lead: 'Keeps the platform improving',
-    note: 'Pays back what built Connie and funds the development that continues.',
+    note: 'Pays back what built ThreadConnect and funds the development that continues.',
   },
   {
     key: 'support',

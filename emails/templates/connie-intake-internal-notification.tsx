@@ -34,7 +34,7 @@ export const ConnieIntakeInternalNotification = ({
   submittedAt = '{{submittedAt}}',
   ppLeadUrl = '',
   ppSyncStatus = 'synced',
-  payloadAdminUrl = 'https://connie.one/admin',
+  payloadAdminUrl = 'https://www.threadconnect.net/admin',
 }: ConnieIntakeInternalNotificationProps) => {
   const synced = ppSyncStatus === 'synced';
 
@@ -49,10 +49,10 @@ export const ConnieIntakeInternalNotification = ({
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -135,7 +135,7 @@ export const ConnieIntakeInternalNotification = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie Intake Notification
+              ThreadConnect Intake Notification
             </Text>
             <Text style={footerText}>
               This is an automated internal notification from connie.one

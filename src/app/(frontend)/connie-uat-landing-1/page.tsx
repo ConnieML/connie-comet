@@ -17,20 +17,20 @@ export default function ConnieUATLandingPage() {
               Help Us Build a More Connected<br />Future for Aging
             </h1>
             <p className="text-xl text-twilio-muted max-w-2xl mx-auto leading-relaxed">
-              Thank you for your interest in Connie. We&apos;re seeking strategic partners to help scale this proven model and transform community-based care.
+              Thank you for your interest in ThreadConnect. We&apos;re seeking strategic partners to help scale this proven model and transform community-based care.
             </p>
           </div>
         </div>
       </div>
 
-      {/* What is Connie UAT */}
+      {/* What is ThreadConnect UAT */}
       <div className="bg-twilio-bg-subtle py-20 md:py-24">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="bg-white border border-twilio-border rounded-lg p-6 md:p-8 shadow-[0_1px_3px_rgba(0,0,0,0.08)]">
-              <h2 className="text-2xl font-semibold text-twilio-navy mb-4">What is Connie UAT?</h2>
+              <h2 className="text-2xl font-semibold text-twilio-navy mb-4">What is ThreadConnect UAT?</h2>
               <p className="text-twilio-muted mb-8 leading-relaxed">
-                <span className="font-semibold text-twilio-navy">User Acceptance Testing (UAT)</span> is the final validation phase before Connie 2.0 goes live. Selected Community-Based Organizations (CBOs) work directly with real users in real scenarios to ensure the platform meets the needs of older adults and the organizations that serve them.
+                <span className="font-semibold text-twilio-navy">User Acceptance Testing (UAT)</span> is the final validation phase before ThreadConnect 2.0 goes live. Selected Community-Based Organizations (CBOs) work directly with real users in real scenarios to ensure the platform meets the needs of older adults and the organizations that serve them.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
                 <div className="text-center p-4">
@@ -65,7 +65,7 @@ export default function ConnieUATLandingPage() {
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-10">
-              <h2 className="text-2xl font-semibold text-twilio-navy mb-2">First 90 Days with Connie</h2>
+              <h2 className="text-2xl font-semibold text-twilio-navy mb-2">First 90 Days with ThreadConnect</h2>
               <p className="text-twilio-muted">A phased onramp designed for your pace. You control each step.</p>
             </div>
 
@@ -122,7 +122,7 @@ export default function ConnieUATLandingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-twilio-teal font-bold">•</span>
-                      <span>Weekly check-ins with Connie team to adjust</span>
+                      <span>Weekly check-ins with ThreadConnect team to adjust</span>
                     </li>
                   </ul>
                   <p className="text-xs italic text-twilio-muted pt-3 border-t border-twilio-border">
@@ -172,7 +172,7 @@ export default function ConnieUATLandingPage() {
               <div className="bg-white border border-twilio-border rounded-lg p-6 shadow-[0_1px_3px_rgba(0,0,0,0.08)]">
                 <h3 className="text-lg font-semibold text-twilio-navy mb-3">Early Access</h3>
                 <p className="text-sm text-twilio-muted leading-relaxed">
-                  Be among the first CBOs to implement Connie 2.0 and gain a competitive advantage in delivering integrated, efficient care.
+                  Be among the first CBOs to implement ThreadConnect 2.0 and gain a competitive advantage in delivering integrated, efficient care.
                 </p>
               </div>
               <div className="bg-white border border-twilio-border rounded-lg p-6 shadow-[0_1px_3px_rgba(0,0,0,0.08)]">
@@ -184,7 +184,7 @@ export default function ConnieUATLandingPage() {
               <div className="bg-white border border-twilio-border rounded-lg p-6 shadow-[0_1px_3px_rgba(0,0,0,0.08)]">
                 <h3 className="text-lg font-semibold text-twilio-navy mb-3">Dedicated Support</h3>
                 <p className="text-sm text-twilio-muted leading-relaxed">
-                  Receive hands-on implementation support, training, and a direct line to the Connie development team.
+                  Receive hands-on implementation support, training, and a direct line to the ThreadConnect development team.
                 </p>
               </div>
               <div className="bg-white border border-twilio-border rounded-lg p-6 shadow-[0_1px_3px_rgba(0,0,0,0.08)]">
@@ -212,7 +212,7 @@ export default function ConnieUATLandingPage() {
                   </svg>
                 </div>
                 <h3 className="text-lg font-semibold text-twilio-navy mb-3">Schedule a Call</h3>
-                <p className="text-sm text-twilio-muted mb-6">Request a live demo and discuss how Connie fits your organization.</p>
+                <p className="text-sm text-twilio-muted mb-6">Request a live demo and discuss how ThreadConnect fits your organization.</p>
                 <a
                   href="https://calendly.com/connie-uat"
                   target="_blank"
@@ -250,7 +250,7 @@ export default function ConnieUATLandingPage() {
                 <h3 className="text-lg font-semibold text-twilio-navy mb-3">Share With a Colleague</h3>
                 <p className="text-sm text-twilio-muted mb-6">Know another CBO leader who should hear about this? Send them this page.</p>
                 <a
-                  href="mailto:?subject=Connie%20UAT%20Program%20-%20Community-Based%20Care%20Technology&body=I%20thought%20you%20might%20be%20interested%20in%20the%20Connie%20UAT%20program%20for%20community-based%20organizations.%20Learn%20more%3A%20https%3A%2F%2Fconnie.one%2Fconnie-uat-landing-1"
+                  href="mailto:?subject=ThreadConnect%20UAT%20Program%20-%20Community-Based%20Care%20Technology&body=I%20thought%20you%20might%20be%20interested%20in%20the%20ThreadConnect%20UAT%20program%20for%20community-based%20organizations.%20Learn%20more%3A%20https%3A%2F%2Fconnie.one%2Fconnie-uat-landing-1"
                   className="inline-block w-full py-3 px-6 bg-white hover:bg-twilio-bg-subtle text-twilio-navy font-semibold rounded-md border border-twilio-border transition-colors"
                 >
                   Email This Page

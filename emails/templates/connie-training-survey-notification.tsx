@@ -34,7 +34,7 @@ export const ConnieTrainingSurveyNotification = ({
   npsScore = '{{npsScore}}',
   npsLabel = '{{npsLabel}}',
   submissionDate = '{{submissionDate}}',
-  spreadsheetUrl = 'https://connie.one/admin',
+  spreadsheetUrl = 'https://www.threadconnect.net/admin',
 }: ConnieTrainingSurveyNotificationProps) => {
   const npsEmoji = npsLabel === 'Promoter' ? '\u2705' : npsLabel === 'Passive' ? '\uD83D\uDE10' : '\u274C';
 
@@ -46,10 +46,10 @@ export const ConnieTrainingSurveyNotification = ({
         <Container style={container}>
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -130,7 +130,7 @@ export const ConnieTrainingSurveyNotification = ({
             <Section style={quickActionsSection}>
               <Text style={quickActionsTitle}>Quick Actions:</Text>
               <Text style={text}>
-                <Link href={`mailto:${email}?subject=Re: Connie Training Survey - ${organization}`} style={actionLink}>
+                <Link href={`mailto:${email}?subject=Re: ThreadConnect Training Survey - ${organization}`} style={actionLink}>
                   Send Email to {name}
                 </Link>
               </Text>
@@ -146,7 +146,7 @@ export const ConnieTrainingSurveyNotification = ({
 
           <Section style={footer}>
             <Text style={footerText}>
-              Connie Survey Notification
+              ThreadConnect Survey Notification
             </Text>
             <Text style={footerText}>
               This is an automated notification from connie.one

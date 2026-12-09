@@ -49,16 +49,16 @@ export const ConnieWelcomeEmail = ({
   return (
     <Html>
       <Head />
-      <Preview>Welcome to Connie - Your account is ready</Preview>
+      <Preview>Welcome to ThreadConnect - Your account is ready</Preview>
       <Body style={main}>
         <Container style={container}>
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -66,7 +66,7 @@ export const ConnieWelcomeEmail = ({
           {/* Main Content */}
           <Section style={content}>
             <Heading style={h1}>
-              Welcome to Connie, {firstName}!
+              Welcome to ThreadConnect, {firstName}!
             </Heading>
 
             {isAdmin ? (
@@ -74,15 +74,15 @@ export const ConnieWelcomeEmail = ({
                 Your administrator account has been created and you can login and start
                 exploring anytime. As the {accountName} administrator, you'll have full access
                 to manage users, configure settings, and oversee your team's communications.
-                Your Connie Account Manager will be reaching out soon to schedule your
-                complimentary orientation sessions. You'll be a Connie pro in no time!
+                Your ThreadConnect Account Manager will be reaching out soon to schedule your
+                complimentary orientation sessions. You'll be a ThreadConnect pro in no time!
               </Text>
             ) : (
               <Text style={text}>
                 Your account has been created and you can login and look around anytime you like.
                 Your {accountName} administrator is {adminName} and they will be contacting you
                 soon with more information about an upcoming new user orientation.
-                You'll be a Connie pro in no time!
+                You'll be a ThreadConnect pro in no time!
               </Text>
             )}
 
@@ -126,11 +126,11 @@ export const ConnieWelcomeEmail = ({
               </table>
             </Section>
 
-            {/* Admin-only: Connie Account Manager */}
+            {/* Admin-only: ThreadConnect Account Manager */}
             {isAdmin && (
               <Section style={managerCard}>
                 <Heading as="h2" style={h2}>
-                  Your Connie Account Manager
+                  Your ThreadConnect Account Manager
                 </Heading>
                 <Text style={managerText}>
                   <strong>{connieAccountManager}</strong>
@@ -138,7 +138,7 @@ export const ConnieWelcomeEmail = ({
                   {connieAccountManagerPhone}
                 </Text>
                 <Text style={text}>
-                  Your dedicated account manager is here to help you get the most out of Connie.
+                  Your dedicated account manager is here to help you get the most out of ThreadConnect.
                   Don't hesitate to reach out with any questions!
                 </Text>
               </Section>
@@ -156,7 +156,7 @@ export const ConnieWelcomeEmail = ({
             {/* CTA Button */}
             <Section style={ctaSection}>
               <Button style={button} href={loginUrl}>
-                Log In to Connie
+                Log In to ThreadConnect
               </Button>
               <Text style={ctaNote}>
                 Use your User ID and temporary password to log in
@@ -170,7 +170,7 @@ export const ConnieWelcomeEmail = ({
                   Book Your Free Orientation Sessions
                 </Heading>
                 <Text style={text}>
-                  As a new Connie account, you receive complimentary orientation sessions
+                  As a new ThreadConnect account, you receive complimentary orientation sessions
                   to help you and your team get up to speed quickly.
                 </Text>
                 <table style={orientationButtons}>
@@ -202,9 +202,9 @@ export const ConnieWelcomeEmail = ({
                 Watch Our Getting Started Guide
               </Heading>
 
-              <Link href="https://connie.one/getting-started" style={videoLink}>
+              <Link href="https://www.threadconnect.net/getting-started" style={videoLink}>
                 <Img
-                  src="https://connie.one/images/video-placeholder.png"
+                  src="https://www.threadconnect.net/images/video-placeholder.png"
                   width="504"
                   height="284"
                   alt="Watch the Getting Started Guide"
@@ -232,7 +232,7 @@ export const ConnieWelcomeEmail = ({
             <Text style={signature}>
               Welcome aboard,
               <br />
-              <strong>The Connie Team</strong>
+              <strong>The ThreadConnect Team</strong>
             </Text>
           </Section>
 
@@ -241,10 +241,10 @@ export const ConnieWelcomeEmail = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie - Communication Platform for Nonprofits
+              ThreadConnect - Communication Platform for Nonprofits
             </Text>
             <Text style={footerText}>
-              <Link href="https://connie.one" style={footerLink}>
+              <Link href="https://www.threadconnect.net" style={footerLink}>
                 connie.one
               </Link>
             </Text>
@@ -269,7 +269,7 @@ ConnieWelcomeEmail.PreviewProps = {
   accountType: 'Agent' as const,
   accountSid: 'ACXXXXX-EXAMPLE-XXXXX-NOT-REAL',
   adminName: 'Maria Rodriguez',
-  temporaryPassword: 'Welcome2Connie!',
+  temporaryPassword: 'Welcome2ThreadConnect!',
   loginUrl: 'https://helpinghands.connie.team',
   connieAccountManager: 'Chris Berno',
   connieAccountManagerPhone: '(555) 555-5555',

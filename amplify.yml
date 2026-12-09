@@ -28,6 +28,13 @@ frontend:
         # purpose: the intake route treats a missing/short token as "PP not configured"
         # and records ppSyncStatus accordingly instead of failing the submission.
         - echo "PP_API_TOKEN=${PP_API_TOKEN:-}" >> .env.production
+        # Data room lock + domain move (2026-12-09). Empty defaults on purpose:
+        # with DATAROOM_USER/PASS unset the data room stays locked for everyone
+        # (fail closed); with CANONICAL_HOST unset there is no old-domain redirect.
+        - echo "DATAROOM_USER=${DATAROOM_USER:-}" >> .env.production
+        - echo "DATAROOM_PASS=${DATAROOM_PASS:-}" >> .env.production
+        - echo "DATAROOM_CONTENT_KEY=${DATAROOM_CONTENT_KEY:-}" >> .env.production
+        - echo "CANONICAL_HOST=${CANONICAL_HOST:-}" >> .env.production
         # Twilio Flex Webchat Configuration
         # NOTE: NEXT_PUBLIC_* vars are baked into the client bundle at build time.
         # Never default them to a string like "default" — that silently ships a

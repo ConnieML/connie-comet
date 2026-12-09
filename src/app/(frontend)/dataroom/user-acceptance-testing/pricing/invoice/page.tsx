@@ -107,7 +107,7 @@ export default function UATSampleInvoicePage() {
               data={PDF}
               type="application/pdf"
               className="w-full h-[1000px] bg-slate-50"
-              aria-label="Connie sample invoice"
+              aria-label="ThreadConnect sample invoice"
             >
               <div className="p-10 text-center">
                 <p className="text-slate-600 mb-4">
@@ -131,7 +131,7 @@ export default function UATSampleInvoicePage() {
               Why the invoice looks like this
             </h2>
             <p className="text-slate-600 leading-relaxed">
-              Connie bills in four categories and they never move around. Direct Usage is what your
+              ThreadConnect bills in four categories and they never move around. Direct Usage is what your
               team actually consumed, passed through at the wholesale cost we pay, with no markup
               during UAT. Indirect Usage, Platform Services and Support Services are flat — $850
               together, every month, no surprises. Once a year we lay your billed usage beside the

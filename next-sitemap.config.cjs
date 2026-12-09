@@ -12,7 +12,8 @@ module.exports = {
     policies: [
       {
         userAgent: '*',
-        disallow: '/admin/*',
+        allow: ['/dataroom/user-acceptance-testing', '/dataroom/legal'],
+        disallow: ['/admin/*', '/dataroom', '/dataroom-portal'],
       },
     ],
     additionalSitemaps: [`${SITE_URL}/pages-sitemap.xml`, `${SITE_URL}/posts-sitemap.xml`],

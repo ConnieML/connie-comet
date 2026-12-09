@@ -23,7 +23,7 @@ export default function ScheduleCard() {
       </CardHeader>
       <CardContent>
         <p className="text-sm text-slate-600 mb-4">
-          Let&apos;s discuss how Connie can help your nonprofit transform communications.
+          Let&apos;s discuss how ThreadConnect can help your nonprofit transform communications.
         </p>
         <Button variant="outline" disabled className="w-full">
           View Available Times (Coming Soon)

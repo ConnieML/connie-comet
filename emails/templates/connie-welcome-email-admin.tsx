@@ -14,7 +14,7 @@ export default function ConnieWelcomeEmailAdmin() {
       accountName="Helping Hands Community Services"
       accountType="Admin"
       accountSid="ACXXXXX-EXAMPLE-XXXXX-NOT-REAL"
-      temporaryPassword="Welcome2Connie!"
+      temporaryPassword="Welcome2ThreadConnect!"
       loginUrl="https://helpinghands.connie.team"
       connieAccountManager="Chris Berno"
       connieAccountManagerPhone="(555) 555-5555"

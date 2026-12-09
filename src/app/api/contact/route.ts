@@ -34,7 +34,7 @@ export async function POST(request: Request) {
     // Send email notification
     const resend = getResendClient()
     await resend.emails.send({
-      from: `${formData.name} via Connie <contact@connie.one>`,
+      from: `${formData.name} via ThreadConnect <contact@connie.one>`,
       replyTo: formData.email,
       to: ['admin@connie.direct', 'careteam@connie.support'],
       subject: `New Contact Form Submission - ${formData.company}`,

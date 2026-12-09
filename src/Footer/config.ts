@@ -34,7 +34,7 @@ export const Footer: GlobalConfig = {
           type: 'text',
           required: true,
           admin: {
-            placeholder: 'Column Title (e.g., "Connie Platform")',
+            placeholder: 'Column Title (e.g., "ThreadConnect Platform")',
           },
         },
         {
@@ -57,7 +57,7 @@ export const Footer: GlobalConfig = {
       maxRows: 4,
       admin: {
         initCollapsed: true,
-        description: 'Footer columns with links (e.g., "Connie Platform", "Resources", "Quick Links")',
+        description: 'Footer columns with links (e.g., "ThreadConnect Platform", "Resources", "Quick Links")',
       },
     },
   ],

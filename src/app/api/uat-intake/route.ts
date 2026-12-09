@@ -132,7 +132,7 @@ export async function POST(request: Request) {
       const resend = getResendClient()
       const { error } = await resend.emails.send({
         // send.connie.one was never verified in Resend. connie.one is.
-        from: 'Connie Team <uat@connie.one>',
+        from: 'ThreadConnect Team <uat@connie.one>',
         to: ['cberno@nevadaseniorservices.org', 'admin@connie.direct', 'cmorris@thebensonagency.com'],
         subject: `New UAT Discovery Form Submission - ${formData.orgName}`,
         react: ConnieUATSubmissionNotification({

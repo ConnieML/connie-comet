@@ -29,8 +29,8 @@ export default buildConfig({
   localization: false,
   admin: {
     meta: {
-      title: 'Connie Admin',
-      description: 'Connie Admin Panel',
+      title: 'ThreadConnect Admin',
+      description: 'ThreadConnect Admin Panel',
       icons: [
         {
           rel: 'icon',
@@ -43,7 +43,7 @@ export default buildConfig({
           url: '/favicon.svg'
         }
       ],
-      titleSuffix: ' - Connie'
+      titleSuffix: ' - ThreadConnect'
     },
     components: {
       // The `BeforeLogin` component renders a message that you see while logging into your admin panel.
@@ -86,7 +86,9 @@ export default buildConfig({
     url: process.env.DATABASE_URI || '',
   }),
   collections: [Pages, Posts, Media, Categories, Users, ExternalDocuments, BrandAssets, TrainingSurveys, UATSubmissions],
-  cors: [getServerSideURL()].filter(Boolean),
+  // Both the new and the old domain, so admin sign-in works on either during the move.
+  cors: [getServerSideURL(), 'https://www.threadconnect.net', 'https://threadconnect.net', 'https://connie.one'].filter(Boolean),
+  csrf: [getServerSideURL(), 'https://www.threadconnect.net', 'https://threadconnect.net', 'https://connie.one'].filter(Boolean),
   globals: [Header, Footer],
   plugins: [
     ...plugins,

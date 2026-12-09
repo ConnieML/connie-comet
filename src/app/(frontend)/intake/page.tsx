@@ -370,7 +370,7 @@ export default function TestingPartnerIntakePage() {
               <div className="bg-green-50 border border-green-200 rounded-lg p-6 mb-6">
                 <h3 className="font-semibold text-slate-800 mb-2">Next Steps:</h3>
                 <ul className="text-left text-slate-600 space-y-2">
-                  <li>• The Connie team will review your information within 2 business days</li>
+                  <li>• The ThreadConnect team will review your information within 2 business days</li>
                   <li>• We&apos;ll calculate your customized pricing estimate</li>
                   <li>• You&apos;ll receive a formal quote via email within 5-7 business days</li>
                   <li>• We&apos;ll schedule a follow-up call to discuss next steps</li>
@@ -476,7 +476,7 @@ export default function TestingPartnerIntakePage() {
                     <p className="text-xl text-slate-700 mb-6 leading-normal">
                       This short intake wizard asks a series of questions about how your
                       organization communicates today. Your answers help us define your
-                      requirements, estimate costs, and set up your new Connie environment for a
+                      requirements, estimate costs, and set up your new ThreadConnect environment for a
                       smooth onboarding experience for your staff.
                     </p>
                     <div className="bg-slate-100 border-2 border-slate-300 rounded-lg p-4 mb-8 max-w-2xl mx-auto">
@@ -826,13 +826,13 @@ export default function TestingPartnerIntakePage() {
                       👥 Staffing & Usage Patterns
                     </h2>
                     <p className="text-lg text-slate-600">
-                      Help us understand who will use Connie and how often.
+                      Help us understand who will use ThreadConnect and how often.
                     </p>
                   </div>
 
                   <div>
                     <p className={labelCls}>
-                      How many people will use Connie in each role?{' '}
+                      How many people will use ThreadConnect in each role?{' '}
                       <span className="text-red-600 text-xl">*</span>
                     </p>
                     <div className="space-y-3">
@@ -927,7 +927,7 @@ export default function TestingPartnerIntakePage() {
                     />
                     <p className="text-base text-slate-500 mt-2 italic">
                       Not sure? That&apos;s completely fine — identifying these patterns is one of
-                      the things Connie helps you do once you&apos;re up and running.
+                      the things ThreadConnect helps you do once you&apos;re up and running.
                     </p>
                   </div>
                 </div>
@@ -941,7 +941,7 @@ export default function TestingPartnerIntakePage() {
                       📞 Current Communication Volumes
                     </h2>
                     <p className="text-lg text-slate-600">
-                      Which channels would you like to bring into Connie? Check a channel and its
+                      Which channels would you like to bring into ThreadConnect? Check a channel and its
                       questions will appear right below it. Best estimates are fine everywhere.
                     </p>
                   </div>
@@ -1173,7 +1173,7 @@ export default function TestingPartnerIntakePage() {
                           {checked && key === 'Social Media' && (
                             <div className="mt-2 mb-2 ml-4 pl-4 border-l-4 border-pink-300 bg-pink-50/50 p-4 rounded-r-xl">
                               <p className={labelCls}>
-                                Which platforms would you like to handle using Connie?
+                                Which platforms would you like to handle using ThreadConnect?
                               </p>
                               <div className="space-y-2">
                                 {SOCIAL_PLATFORMS.map((platform) => {
@@ -1522,7 +1522,7 @@ export default function TestingPartnerIntakePage() {
                       🎯 Your Vision & Aspirations
                     </h2>
                     <p className="text-lg text-slate-600">
-                      Share your hopes and expectations for becoming a Connie Testing Partner.
+                      Share your hopes and expectations for becoming a ThreadConnect Testing Partner.
                     </p>
                   </div>
                   <div>
@@ -1531,7 +1531,7 @@ export default function TestingPartnerIntakePage() {
                     </label>
                     <textarea
                       id="excitedAbout"
-                      placeholder="Share what you're hoping to achieve, any specific challenges you're facing, features you're excited about, or how you envision Connie transforming your organization's communications..."
+                      placeholder="Share what you're hoping to achieve, any specific challenges you're facing, features you're excited about, or how you envision ThreadConnect transforming your organization's communications..."
                       value={formData.excitedAbout}
                       onChange={(e) => set('excitedAbout', e.target.value)}
                       rows={6}
@@ -1570,7 +1570,7 @@ export default function TestingPartnerIntakePage() {
 
                     <div>
                       <label htmlFor="howHeard" className={labelCls}>
-                        How did you hear about the Connie Testing Partner program?
+                        How did you hear about the ThreadConnect Testing Partner program?
                       </label>
                       <select
                         id="howHeard"
@@ -1579,8 +1579,8 @@ export default function TestingPartnerIntakePage() {
                         className={inputCls}
                       >
                         <option value="">Select...</option>
-                        <option value="Direct outreach from the Connie team">
-                          Direct outreach from the Connie team
+                        <option value="Direct outreach from the ThreadConnect team">
+                          Direct outreach from the ThreadConnect team
                         </option>
                         <option value="Referral from another organization">
                           Referral from another organization
@@ -1623,7 +1623,7 @@ export default function TestingPartnerIntakePage() {
                         </p>
                         <div className="flex flex-wrap justify-center gap-3">
                           <a
-                            href="https://connie.one/acceptable-use-policy"
+                            href="https://www.threadconnect.net/acceptable-use-policy"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1632,7 +1632,7 @@ export default function TestingPartnerIntakePage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/terms-of-service"
+                            href="https://www.threadconnect.net/terms-of-service"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1641,7 +1641,7 @@ export default function TestingPartnerIntakePage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/privacy-policy"
+                            href="https://www.threadconnect.net/privacy-policy"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1650,7 +1650,7 @@ export default function TestingPartnerIntakePage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/dataroom/legal"
+                            href="https://www.threadconnect.net/dataroom/legal"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1661,7 +1661,7 @@ export default function TestingPartnerIntakePage() {
                       </div>
                       <div className="border-t border-slate-300 pt-4">
                         <p className="text-sm text-slate-600 text-center">
-                          By submitting, you agree to receive communications from the Connie team
+                          By submitting, you agree to receive communications from the ThreadConnect team
                           about the Testing Partner program.
                         </p>
                       </div>

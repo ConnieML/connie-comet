@@ -307,7 +307,7 @@ export default function UATDiscoveryPage() {
                 </button>
               </div>
 
-              {/* Connie Logo */}
+              {/* ThreadConnect Logo */}
               <div className="mt-8 flex justify-center opacity-40 hover:opacity-60 transition-opacity">
                 <Image
                   src="/threadconnect-logo-darkteal.svg"
@@ -397,7 +397,7 @@ export default function UATDiscoveryPage() {
                     <p className="text-xl text-slate-700 mb-6 leading-normal">
                       The following intake wizard will ask you a series of business operations
                       questions. The information provided will be used to define your organizations
-                      requirements, estimate costs and and set up your new Connie environment for
+                      requirements, estimate costs and and set up your new ThreadConnect environment for
                       quick and easy onboarding process and adoption by your staff. Click &ldquo;Next&rdquo; to
                       get
                     </p>
@@ -719,14 +719,14 @@ export default function UATDiscoveryPage() {
                       👥 Staffing & Usage Patterns
                     </h2>
                     <p className="text-lg text-slate-600">
-                      Help us understand who will use Connie and how often.
+                      Help us understand who will use ThreadConnect and how often.
                     </p>
                   </div>
 
                   <div className="space-y-8">
                     <div>
                       <label className="block text-base font-semibold text-slate-900 mb-3">
-                        How many staff members will actively use Connie?{' '}
+                        How many staff members will actively use ThreadConnect?{' '}
                         <span className="text-red-600 text-xl">*</span>
                       </label>
                       <input
@@ -743,7 +743,7 @@ export default function UATDiscoveryPage() {
 
                     <div>
                       <label className="block text-base font-semibold text-slate-900 mb-3">
-                        Please describe the roles of staff who will use Connie <span className="text-red-600 text-xl">*</span>
+                        Please describe the roles of staff who will use ThreadConnect <span className="text-red-600 text-xl">*</span>
                       </label>
                       <textarea
                         required
@@ -929,7 +929,7 @@ export default function UATDiscoveryPage() {
                         {formData.channelsToMigrate.includes('Social Media') && (
                           <div className="mt-4 pl-4 border-l-4 border-pink-300 bg-pink-50/50 p-4 rounded-r-xl">
                             <label className="block text-base font-semibold text-slate-900 mb-3">
-                              Which social media platforms would you like to handle using Connie?
+                              Which social media platforms would you like to handle using ThreadConnect?
                             </label>
                             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                               {[
@@ -1479,7 +1479,7 @@ export default function UATDiscoveryPage() {
                         Tell us about your goals, expectations, challenges, and aspirations for participating in the UAT cohort
                       </label>
                       <textarea
-                        placeholder="Share what you're hoping to achieve, any specific challenges you're facing, features you're excited about, or how you envision Connie transforming your organization's communications..."
+                        placeholder="Share what you're hoping to achieve, any specific challenges you're facing, features you're excited about, or how you envision ThreadConnect transforming your organization's communications..."
                         value={formData.excitedAbout}
                         onChange={(e) => setFormData({ ...formData, excitedAbout: e.target.value })}
                         rows={6}
@@ -1520,7 +1520,7 @@ export default function UATDiscoveryPage() {
 
                     <div>
                       <label className="block text-base font-semibold text-slate-900 mb-3">
-                        How did you hear about the Connie UAT Cohort?
+                        How did you hear about the ThreadConnect UAT Cohort?
                       </label>
                       <select
                         value={formData.howHeard}
@@ -1529,7 +1529,7 @@ export default function UATDiscoveryPage() {
                       >
                         <option value="">Select...</option>
                         <option value="Direct outreach from NSS/Connie team">
-                          Direct outreach from NSS/Connie team
+                          Direct outreach from the NSS/ThreadConnect team
                         </option>
                         <option value="Referral from another organization">
                           Referral from another organization
@@ -1569,7 +1569,7 @@ export default function UATDiscoveryPage() {
                         </p>
                         <div className="flex flex-wrap justify-center gap-3">
                           <a
-                            href="https://connie.one/acceptable-use-policy"
+                            href="https://www.threadconnect.net/acceptable-use-policy"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1578,7 +1578,7 @@ export default function UATDiscoveryPage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/terms-of-service"
+                            href="https://www.threadconnect.net/terms-of-service"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1587,7 +1587,7 @@ export default function UATDiscoveryPage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/privacy-policy"
+                            href="https://www.threadconnect.net/privacy-policy"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1596,7 +1596,7 @@ export default function UATDiscoveryPage() {
                           </a>
                           <span className="text-slate-400">•</span>
                           <a
-                            href="https://connie.one/dataroom/legal"
+                            href="https://www.threadconnect.net/dataroom/legal"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-tc-600 hover:text-tc-800 underline text-base"
@@ -1607,7 +1607,7 @@ export default function UATDiscoveryPage() {
                       </div>
                       <div className="border-t border-slate-300 pt-4">
                         <p className="text-sm text-slate-600 text-center">
-                          By submitting, you agree to receive communications from Nevada Senior Services about the Connie UAT program.
+                          By submitting, you agree to receive communications from Nevada Senior Services about the ThreadConnect UAT program.
                         </p>
                       </div>
                     </div>

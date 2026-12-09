@@ -218,7 +218,7 @@ export default function CategoryPage({ params }: PageProps) {
                       </h3>
                       
                       <p className="text-sm text-slate-600 mb-3">
-                        Collection of Connie-related surveys for training, user feedback, and program evaluation
+                        Collection of ThreadConnect-related surveys for training, user feedback, and program evaluation
                       </p>
 
                       <div className="flex justify-between items-center text-xs text-slate-600 mb-3">
@@ -290,7 +290,7 @@ export default function CategoryPage({ params }: PageProps) {
                       Business Associate Agreement
                     </h3>
                     <p className="text-sm text-slate-500 mb-3">
-                      Connie BAA template for third-party organizations adopting the platform under SaaS terms
+                      ThreadConnect BAA template for third-party organizations adopting the platform under SaaS terms
                     </p>
                     <div className="flex justify-between items-center text-xs text-slate-500 mb-3">
                       <span>UNDER LEGAL REVIEW</span>

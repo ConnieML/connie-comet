@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Acceptable Use Policy | Connie',
-  description: 'Connie Acceptable Use Policy - Rules and guidelines for using Connie services.',
+  title: 'Acceptable Use Policy | ThreadConnect',
+  description: 'ThreadConnect Acceptable Use Policy - Rules and guidelines for using ThreadConnect services.',
 }
 
 export default function AcceptableUsePolicyPage() {
@@ -30,13 +30,13 @@ export default function AcceptableUsePolicyPage() {
           {/* Introduction */}
           <div className="mb-12">
             <p className="text-lg text-slate-700 leading-relaxed">
-              This Acceptable Use Policy (&ldquo;AUP&rdquo;) describes rules that apply to any party (&ldquo;you&rdquo;, &ldquo;your&rdquo;, &ldquo;yours&rdquo;, or &ldquo;Customer&rdquo;) using any products and services provided by ConnieML, Inc. or any of its affiliates (&ldquo;Services&rdquo;) and any user of the Services, including via any products and services provided by Customer (&ldquo;End User&rdquo;). ConnieML, Inc. together with its affiliates will be referred to as &ldquo;Connie&rdquo; in this AUP.
+              This Acceptable Use Policy (&ldquo;AUP&rdquo;) describes rules that apply to any party (&ldquo;you&rdquo;, &ldquo;your&rdquo;, &ldquo;yours&rdquo;, or &ldquo;Customer&rdquo;) using any products and services provided by ConnieML, Inc. or any of its affiliates (&ldquo;Services&rdquo;) and any user of the Services, including via any products and services provided by Customer (&ldquo;End User&rdquo;). ConnieML, Inc. together with its affiliates will be referred to as &ldquo;ThreadConnect&rdquo; in this AUP.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed mt-4">
-              The prohibited conduct in this AUP is not exhaustive. Customer is responsible for its End Users&apos; compliance with this AUP and making its End Users aware of this AUP. If Customer or any End User violates this AUP, Connie may suspend Customer&apos;s use of the Services.
+              The prohibited conduct in this AUP is not exhaustive. Customer is responsible for its End Users&apos; compliance with this AUP and making its End Users aware of this AUP. If Customer or any End User violates this AUP, ThreadConnect may suspend Customer&apos;s use of the Services.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed mt-4">
-              This AUP may be updated by Connie from time to time upon reasonable notice, which may be provided via Customer&apos;s account, email, or by posting an updated version of this AUP at{' '}
+              This AUP may be updated by ThreadConnect from time to time upon reasonable notice, which may be provided via Customer&apos;s account, email, or by posting an updated version of this AUP at{' '}
               <Link href="/acceptable-use-policy" className="text-indigo-600 hover:text-indigo-800 underline">
                 connie.one/acceptable-use-policy
               </Link>.
@@ -49,7 +49,7 @@ export default function AcceptableUsePolicyPage() {
               Prohibited Activities
             </h2>
             <p className="text-lg text-slate-700 leading-relaxed mb-6">
-              Do not use the Services to engage in or encourage any activity that is illegal, deceptive, harmful, a violation of others&apos; rights, or harmful to Connie&apos;s business operations or reputation, including:
+              Do not use the Services to engage in or encourage any activity that is illegal, deceptive, harmful, a violation of others&apos; rights, or harmful to ThreadConnect&apos;s business operations or reputation, including:
             </p>
 
             {/* Violations of Laws */}
@@ -173,7 +173,7 @@ export default function AcceptableUsePolicyPage() {
               Special Considerations for Nonprofit Organizations
             </h2>
             <p className="text-slate-700 leading-relaxed mb-4">
-              Given Connie&apos;s focus on serving nonprofit and community-based organizations, additional care must be taken to:
+              Given ThreadConnect&apos;s focus on serving nonprofit and community-based organizations, additional care must be taken to:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-slate-700">
               <li>Ensure all communications comply with nonprofit regulations and ethical standards</li>
@@ -189,7 +189,7 @@ export default function AcceptableUsePolicyPage() {
               Service and Country Specific Requirements
             </h2>
             <p className="text-slate-700 leading-relaxed">
-              Additional requirements for specific Services, including any country specific requirements and products and services that are purchased from Connie, but provided, or otherwise made available, by a third party, apply solely to the extent Customer uses those specific Services or third-party products and services.
+              Additional requirements for specific Services, including any country specific requirements and products and services that are purchased from ThreadConnect, but provided, or otherwise made available, by a third party, apply solely to the extent Customer uses those specific Services or third-party products and services.
             </p>
           </section>
 
@@ -202,7 +202,7 @@ export default function AcceptableUsePolicyPage() {
               Violations of this AUP, including any prohibited content or communications, may be reported to{' '}
               <a href="mailto:abuse@connie.one" className="text-indigo-600 hover:text-indigo-800 underline font-medium">
                 abuse@connie.one
-              </a>. Customer agrees to immediately report any violation of this AUP to Connie and provide cooperation, as requested by Connie, to investigate and/or remedy that violation.
+              </a>. Customer agrees to immediately report any violation of this AUP to ThreadConnect and provide cooperation, as requested by ThreadConnect, to investigate and/or remedy that violation.
             </p>
           </section>
 
@@ -212,7 +212,7 @@ export default function AcceptableUsePolicyPage() {
               Contact Information
             </h2>
             <div className="text-slate-700">
-              <p className="font-medium text-slate-900 mb-3">Connie</p>
+              <p className="font-medium text-slate-900 mb-3">ThreadConnect</p>
               <p className="leading-relaxed">
                 By Nevada Senior Services, Inc<br />
                 901 North Jones Boulevard<br />

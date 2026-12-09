@@ -3,7 +3,7 @@
 import React, { useEffect, useState, useCallback } from 'react'
 import Link from 'next/link'
 
-// Connie Care Team Webchat Configuration - loaded from environment variables
+// ThreadConnect Care Team Webchat Configuration - loaded from environment variables
 // Webchat 3.x.x uses deploymentKey only (no accountSid/flexFlowSid needed)
 const DEPLOYMENT_KEY = process.env.NEXT_PUBLIC_WEBCHAT_DEPLOYMENT_KEY || ''
 const AVAILABILITY_URL = process.env.NEXT_PUBLIC_WEBCHAT_AVAILABILITY_URL || ''
@@ -161,10 +161,10 @@ export const WebchatWidget: React.FC = () => {
       },
       disablePreEngagementForm: false,
       preEngagementConfig: {
-        title: 'Connie Sales',
-        description: 'Welcome to Connie! Please fill out the form below to start chatting with our team.',
+        title: 'ThreadConnect Sales',
+        description: 'Welcome to ThreadConnect! Please fill out the form below to start chatting with our team.',
         submitLabel: 'Start Chat',
-        footerLabel: 'Powered by Connie',
+        footerLabel: 'Powered by ThreadConnect',
         fields: [
           {
             label: 'Your Name',

@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 
-// Connie sales webchat availability endpoint.
+// ThreadConnect sales webchat availability endpoint.
 //
 // Currently runs in "always-available" mode — the widget opens unconditionally.
 // If no agent is on shift when a visitor submits the pre-engagement form,

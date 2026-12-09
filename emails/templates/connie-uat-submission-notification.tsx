@@ -39,10 +39,10 @@ export const ConnieUATSubmissionNotification = ({
           {/* Logo */}
           <Section style={logoSection}>
             <Img
-              src="https://connie.one/connie-logo_v1-white.svg"
+              src="https://www.threadconnect.net/threadconnect-logo-white.svg"
               width="193"
-              height="51"
-              alt="Connie"
+              height="63"
+              alt="ThreadConnect"
               style={logo}
             />
           </Section>
@@ -160,7 +160,7 @@ export const ConnieUATSubmissionNotification = ({
             <Section style={quickActionsSection}>
               <Text style={quickActionsTitle}>Quick Actions:</Text>
               <Text style={text}>
-                <Link href={`mailto:${email}?subject=Re: Connie UAT Program - ${organizationName}`} style={actionLink}>
+                <Link href={`mailto:${email}?subject=Re: ThreadConnect UAT Program - ${organizationName}`} style={actionLink}>
                   📧 Send Email to {contactName}
                 </Link>
               </Text>
@@ -170,7 +170,7 @@ export const ConnieUATSubmissionNotification = ({
                 </Link>
               </Text>
               <Text style={text}>
-                <Link href="https://connie.one/dataroom/user-acceptance-testing/discovery" style={actionLink}>
+                <Link href="https://www.threadconnect.net/dataroom/user-acceptance-testing/discovery" style={actionLink}>
                   📋 View Form
                 </Link>
               </Text>
@@ -182,7 +182,7 @@ export const ConnieUATSubmissionNotification = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Connie UAT Admin Notification
+              ThreadConnect UAT Admin Notification
             </Text>
             <Text style={footerText}>
               This is an automated notification from connie.one

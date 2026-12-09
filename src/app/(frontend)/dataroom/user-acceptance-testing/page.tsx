@@ -40,7 +40,7 @@ export default function UATHubPage() {
             User Acceptance & Beta Testing
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Comprehensive testing resources, documentation, and interactive dashboards for Connie 2.0 feature validation
+            Comprehensive testing resources, documentation, and interactive dashboards for ThreadConnect 2.0 feature validation
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export default function UATHubPage() {
                   </h3>
                   
                   <p className="text-slate-600 mb-6 leading-relaxed">
-                    Interactive dashboard showing all Connie UAT activities, testing progress, beta feedback, and campaign status across all features
+                    Interactive dashboard showing all ThreadConnect UAT activities, testing progress, beta feedback, and campaign status across all features
                   </p>
 
                   <div className="flex justify-between items-center text-sm text-slate-600 mb-4">
@@ -239,7 +239,7 @@ export default function UATHubPage() {
             <div className="text-center">
               <h2 className="text-2xl font-semibold text-slate-800 mb-4">UAT Program Overview</h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Our User Acceptance Testing program ensures every Connie feature meets the reliability, usability, 
+                Our User Acceptance Testing program ensures every ThreadConnect feature meets the reliability, usability, 
                 and accessibility standards required by nonprofit organizations serving vulnerable populations.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">

@@ -90,7 +90,7 @@ export default function DataroomPage() {
       <div className="container mx-auto px-6 py-16 relative z-10">
         <div className="text-center mb-16">
           <h1 className="text-5xl font-light text-slate-800 mb-6">
-            🔒 Connie Corp Data Room
+            🔒 ThreadConnect Data Room
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto mb-4">
             Secure access to corporate documents and financial information for stakeholders

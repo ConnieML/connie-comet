@@ -163,7 +163,7 @@ export default function UATRateCardPage() {
                 <ul className="text-sm text-slate-700 space-y-2 list-disc pl-5">
                   <li>
                     <strong>
-                      {SUPPORT.onboardingHoursTotal} hours of Connie Premium Support
+                      {SUPPORT.onboardingHoursTotal} hours of ThreadConnect Premium Support
                     </strong>{' '}
                     — {SUPPORT.onboardingHoursPerMonth} hours a month across your first{' '}
                     {SUPPORT.onboardingMonths} months. Unused hours roll forward through your UAT
@@ -232,7 +232,7 @@ export default function UATRateCardPage() {
           <p className="mt-8 text-xs text-slate-500 text-center leading-relaxed max-w-3xl mx-auto">
             Rates re-derived in {AUDIT_DATE} two ways — from actual June and July 2026 carrier
             invoices, and from current published rate cards — with any disagreement resolved in
-            favour of published list price. Full working papers are held with Connie finance.
+            favour of published list price. Full working papers are held with ThreadConnect finance.
           </p>
         </div>
       </div>
