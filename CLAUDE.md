@@ -5,6 +5,16 @@
 - **`amplify.yml` env var defaults are a landmine for `NEXT_PUBLIC_*` vars.** The `${VAR:-default}` pattern silently bakes the literal string `"default"` into the client bundle at build time when a var is unset in the Amplify console. This broke the Connie webchat widget from Dec 2025 → Apr 2026 without anyone noticing. Full diagnostic + fix protocol: [`docs/runbooks/nextjs-amplify-env-var-poisoning.md`](./docs/runbooks/nextjs-amplify-env-var-poisoning.md).
 - **"Deployed" ≠ "works".** Every user-facing change needs one click-through in production before marking done. The Webchat 3.x section below was marked "COMPLETE — DEPLOYED TO PRODUCTION" for four months while the widget was showing "We're Currently Away" to every visitor. Don't repeat this.
 
+## ThreadConnect workspace (since 2026-12-09) — read first
+
+- **Canonical host: `www.threadconnect.net`.** `connie.one`, `www.connie.one` and bare `threadconnect.net` 307-forward to it via `src/middleware.ts` when `CANONICAL_HOST` is set. `/api/*` is never forwarded. **Rollback:** unset `CANONICAL_HOST` on the Amplify `main` branch and redeploy.
+- **Next only reads `src/middleware.ts`.** There is no root `middleware.ts` (a dead duplicate was removed).
+- **Data room lock:** one shared HTTP Basic login (`DATAROOM_USER` / `DATAROOM_PASS`) on `/dataroom/**` and `/dataroom-portal/**`, checked in middleware and again in both layouts. Public by design: `/dataroom/user-acceptance-testing/**` and `/dataroom/legal`. Fails closed if the vars are unset or the password is under 12 characters. Values: `~/.claude/credentials/THREADCONNECT-DATAROOM-ACCESS.md`.
+- **This repo is public, so private files are sealed.** Source folder (outside the repo): `~/projects/connie/BizOps/Finance/ThreadConnect-Dataroom/files`. Add or change a file there, then `DATAROOM_CONTENT_KEY=<key> node scripts/dataroom-seal.mjs <that folder>`, commit `src/dataroom-sealed/bundle.ts`, push `main`. Served decrypted, behind the lock, at `/dataroom/files/<path>`. The 2027 calculator master lives in `BizOps/Finance/UAT Pricing/2027/05-calculator/index.html`; copy it into the source folder before resealing.
+- **Env vars are baked in at build time** (amplify.yml writes them to `.env.production`). Changing one needs a redeploy. For local testing, export them before `pnpm build`, not only before `pnpm start`.
+- **Amplify env lives in two places.** App level: the older keys (DATABASE_URI, GOOGLE_PRIVATE_KEY, RESEND_API_KEY, S3_*…). **Branch `main`:** DATAROOM_*, CANONICAL_HOST, NEXT_PUBLIC_SERVER_URL, NEXT_PUBLIC_WEBCHAT_AVAILABILITY_URL (overrides the app-level connie.one value), and real PAYLOAD_SECRET / PREVIEW_SECRET / CRON_SECRET (until 2026-12-09 these were the literal `default`). Change branch vars with `aws amplify update-branch` and a complete map; never touch the app-level map casually (GOOGLE_PRIVATE_KEY escaping, see below).
+- **Email still sends from `@connie.one`** (the only domain verified in Resend). Display names say ThreadConnect.
+
 ## Project Overview
 - Next.js/Payload CMS project for connie.one
 - Connie is a startup CPAAS for nonprofits (digital transformation, ops efficiency, scale impact)
