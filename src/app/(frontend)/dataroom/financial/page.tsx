@@ -75,10 +75,10 @@ export default function FinancialPage() {
                 <h4 className="font-semibold text-teal-900 mb-1">Pricing Page (draft)</h4>
                 <p className="text-sm text-teal-700">Silver, Gold and Platinum as a customer would see them.</p>
               </a>
-              <div className="block p-4 bg-white rounded-lg border border-dashed border-teal-300">
+              <a href="/dataroom/files/pricing-2027/calculator/index.html" target="_blank" rel="noopener noreferrer" className="block p-4 bg-white rounded-lg border border-teal-300 hover:border-teal-500 hover:shadow-md transition-all">
                 <h4 className="font-semibold text-teal-900 mb-1">2027 Calculator</h4>
-                <p className="text-sm text-teal-700">Coming next, beside the 2026 calculator below, so the two can be compared.</p>
-              </div>
+                <p className="text-sm text-teal-700">Package margins, seat cost and break-even. Compare with the 2026 P&amp;L calculator below.</p>
+              </a>
             </div>
           </div>
 
