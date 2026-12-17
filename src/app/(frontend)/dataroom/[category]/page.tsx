@@ -268,6 +268,44 @@ export default function CategoryPage({ params }: PageProps) {
                     </div>
                   </div>
                 </Link>
+
+                {/* Brand Kit Card: a sealed file, so a plain link that opens in a new tab */}
+                <a
+                  href="/dataroom/files/brand-kit/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group"
+                >
+                  <div className="bg-gradient-to-br from-teal-50 to-cyan-50 border-2 border-teal-200 rounded-xl p-6 hover:from-teal-100 hover:to-cyan-100 hover:border-teal-300 transition-all duration-300 hover:transform hover:scale-[1.02] shadow-lg hover:shadow-xl">
+                    {/* Brand Kit Icon */}
+                    <div className="text-center mb-4">
+                      <div className="text-4xl mb-2">🎨</div>
+                      <div className="inline-block px-2 py-1 bg-teal-100 text-teal-800 text-xs rounded-full border border-teal-300">
+                        BRAND KIT
+                      </div>
+                    </div>
+
+                    {/* Brand Kit Info */}
+                    <div className="text-center">
+                      <h3 className="text-lg font-medium text-slate-800 mb-2 group-hover:text-teal-700 transition-colors">
+                        ThreadConnect Brand Kit
+                      </h3>
+
+                      <p className="text-sm text-slate-600 mb-3">
+                        Logos, colours and type on one page, with the rules for using them on reports, decks and new pages
+                      </p>
+
+                      <div className="flex justify-between items-center text-xs text-slate-600 mb-3">
+                        <span>BRAND</span>
+                        <span>🖼️ Logos + colours</span>
+                      </div>
+
+                      <div className="text-xs text-teal-700 font-medium">
+                        Open Brand Kit →
+                      </div>
+                    </div>
+                  </div>
+                </a>
               </>
             )}
 

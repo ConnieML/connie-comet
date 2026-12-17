@@ -28,6 +28,9 @@ const TYPES = {
   '.jpg': 'image/jpeg',
   '.pdf': 'application/pdf',
   '.json': 'application/json',
+  // Plain text so a browser shows these inline instead of downloading them.
+  '.md': 'text/plain; charset=utf-8',
+  '.tsv': 'text/plain; charset=utf-8',
   '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 }
